@@ -1,0 +1,76 @@
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: hsl(293, 93%, 88%);
+    color: #222;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    user-select: none;
+}
+
+#game {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#hud {
+    display: flex;
+    gap: 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#canvas {
+    background: #127807;
+    border: 2px solid #333;
+    border-radius: 6px;
+    touch-action: none;
+}
+
+#controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+#controls .row {
+    display: flex;
+    gap: 6px;
+}
+
+.ctrl {
+    width: 56px;
+    height: 56px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background: #1a3a5c;
+    color: #fff;
+    cursor: pointer;
+}
+
+.ctrl:active {
+    background: #0f2440;
+}
+
+#start {
+    padding: 12px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    background: yellow;
+    border: 2px solid #333;
+    border-radius: 10px;
+    cursor: pointer;
+}
